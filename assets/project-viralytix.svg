@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="600" height="190" role="img" aria-label="VIRALYTIX — AI Viral Outbreak Analysis Platform">
+  <defs>
+    <linearGradient id="vyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B1221"/>
+    </linearGradient>
+    <radialGradient id="vyGlow" cx="82%" cy="54%" r="46%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vyTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="vyArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="vyF" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, monospace; }
+    .sans { font-family: 'Inter', -apple-system, 'Segoe UI', system-ui, sans-serif; }
+  </style>
+
+  <rect x="1" y="1" width="598" height="188" rx="12" fill="url(#vyBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="598" height="188" rx="12" fill="url(#vyGlow)"/>
+  <rect x="1" y="1" width="598" height="3" rx="1.5" fill="url(#vyTop)"/>
+
+  <!-- Right Side Signal Curve & Spatial Nodes -->
+  <g transform="translate(362, 26)">
+    <!-- Mini Grid -->
+    <g stroke="#1E293B" stroke-width="0.7">
+      <line x1="8" y1="24" x2="210" y2="24"/>
+      <line x1="8" y1="56" x2="210" y2="56"/>
+      <line x1="8" y1="88" x2="210" y2="88"/>
+      <line x1="8" y1="120" x2="210" y2="120"/>
+    </g>
+
+    <!-- Area & Line -->
+    <path d="M 8 112 C 42 108, 60 88, 86 78 C 114 66, 134 36, 158 44 C 180 51, 192 64, 210 58 L 210 120 L 8 120 Z" fill="url(#vyArea)"/>
+    <path d="M 8 112 C 42 108, 60 88, 86 78 C 114 66, 134 36, 158 44 C 180 51, 192 64, 210 58" fill="none" stroke="#22D3EE" stroke-width="1.9" stroke-linecap="round"/>
+
+    <!-- Forecast Dashed Extension -->
+    <line x1="158" y1="18" x2="158" y2="120" stroke="#60A5FA" stroke-width="0.9" stroke-dasharray="3 3" stroke-opacity="0.55"/>
+
+    <!-- Pulsing Cluster Markers (SMIL for cross-browser compatibility) -->
+    <circle cx="86" cy="78" r="4" fill="none" stroke="#60A5FA" stroke-width="1.2">
+      <animate attributeName="r" values="4;18" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="158" cy="44" r="4" fill="none" stroke="#22D3EE" stroke-width="1.4">
+      <animate attributeName="r" values="4;20" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="86" cy="78" r="3.5" fill="#0B1120" stroke="#60A5FA" stroke-width="1.6"/>
+    <circle cx="158" cy="44" r="4.5" fill="#0B1120" stroke="#22D3EE" stroke-width="1.8" filter="url(#vyF)"/>
+    <circle cx="210" cy="58" r="3" fill="#A78BFA"/>
+
+    <text x="109" y="144" text-anchor="middle" fill="#475569" font-size="8.2" letter-spacing="1.3" class="mono">FORECAST · MUTATION TELEMETRY</text>
+  </g>
+
+  <!-- Left Content -->
+  <g transform="translate(28, 30)">
+    <rect width="128" height="22" rx="11" fill="#0C223A" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="13" cy="11" r="2.8" fill="#22D3EE"/>
+    <text x="23" y="14.5" fill="#7DD3FC" font-size="9.5" letter-spacing="1.2" class="mono">PUBLIC REPO</text>
+
+    <text x="0" y="66" fill="#F8FAFC" font-size="30" font-weight="700" letter-spacing="-0.5" class="sans">VIRALYTIX</text>
+    <text x="0" y="92" fill="#94A3B8" font-size="13" class="sans">Viral Outbreak Analysis Platform</text>
+    <text x="0" y="110" fill="#64748B" font-size="12" class="sans">AI Risk Scoring · Geospatial Maps · FastAPI</text>
+
+    <text x="0" y="140" fill="#22D3EE" font-size="9.5" letter-spacing="1.5" class="mono">03 // PREDICTIVE ANALYTICS</text>
+  </g>
+</svg>

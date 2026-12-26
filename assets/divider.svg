@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#3B82F6" stop-opacity="0.7"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.7"/>
+      <stop offset="82%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divLine)" stroke-width="1"/>
+  <rect x="-140" y="13" width="180" height="2" rx="1" fill="url(#pulseBar)">
+    <animate attributeName="x" values="-180;1200" dur="5.6s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(600, 14)">
+    <polygon points="0,-4.5 4.5,0 0,4.5 -4.5,0" fill="#090D16" stroke="#60A5FA" stroke-width="1.2"/>
+    <circle cx="0" cy="0" r="1.4" fill="#22D3EE"/>
+  </g>
+</svg>
