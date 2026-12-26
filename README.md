@@ -250,11 +250,6 @@ I work across **AI/ML and software engineering**, focused on turning ideas into 
   />
 </p>
 
-<!--
-  Contribution Snake:
-  Once .github/workflows/snake.yml runs on GitHub Actions (with Read & Write workflow permissions)
-  and generates the `output` branch, uncomment the block below:
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahoo-tech/sahoo-tech/output/github-contribution-grid-snake-dark.svg" />
@@ -262,7 +257,6 @@ I work across **AI/ML and software engineering**, focused on turning ideas into 
     <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/sahoo-tech/sahoo-tech/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
--->
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
